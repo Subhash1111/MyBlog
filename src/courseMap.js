@@ -3,11 +3,12 @@ export const courseMap = {
   week1: {
     label: "Week 1 – Foundations & SQL",
     sections: [
-      { file: "01_de_role.md", label: "Role of a Data Engineer" },
-      { file: "02_oltp_olap.md", label: "OLTP vs OLAP" },
-      { file: "03_cloud_dw.md", label: "Cloud Data Warehousing" },
-      { file: "04_sql_fundamentals.md", label: "SQL Fundamentals" },
-      { file: "05_snowflake_basics.md", label: "Snowflake Focus" },
+      { file: "00_course_overview.md", label: "Course Overview" },
+      { file: "01_sql_fundementals.md", label: "SQL Database & Fundamentals" },
+      { file: "02_star_snowflake.md", label: "Schema Types" },
+      { file: "03_dimensions_facts.md", label: "Dimensions vs Facts" },
+      { file: "04_etl_vs_elt.md", label: "ETL vs ELT" },
+      { file: "05_snowflake_fundamentals.md", label: "Snowflake Fundementals" },
       { file: "06_hands_on.md", label: "Hands-on Practicals" }
     ]
   },
@@ -15,13 +16,10 @@ export const courseMap = {
     label: "Week 2 – Data Modeling & Semi-Structured Data",
     sections: [
       { file: "01_overview.md", label: "Overview" },
-      { file: "02_star_snowflake.md", label: "Star & Snowflake Schemas" },
-      { file: "03_dimensions_facts.md", label: "Dimensions vs Facts" },
-      { file: "04_etl_vs_elt.md", label: "ETL vs ELT" },
-      { file: "05_structured_vs_semi.md", label: "Structured vs Semi-Structured" },
-      { file: "06_variant_flatten.md", label: "VARIANT & Flatten JSON" },
-      { file: "07_micro_partitions_timetravel.md", label: "Micro-partitions & Time Travel" },
-      { file: "08_hands_on.md", label: "Hands-on Labs" }
+      { file: "02_structured_vs_semi.md", label: "Structured vs Semi-Structured" },
+      { file: "03_variant_flatten.md", label: "VARIANT & Flatten JSON" },
+      { file: "04_micro_partitions_timetravel.md", label: "Micro-partitions & Time Travel" },
+      { file: "05_hands_on.md", label: "Hands-on Labs" }
     ]
   },
   week3: {

@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from "react";
 import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 
 export default function Content({ week, file }) {
   const [content, setContent] = useState("");
@@ -25,7 +26,9 @@ export default function Content({ week, file }) {
   return (
     <main className="content">
       <div className="contentInner">
-        <ReactMarkdown>{content}</ReactMarkdown>
+        <ReactMarkdown remarkPlugins={[remarkGfm]}>
+          {content}
+        </ReactMarkdown>
       </div>
     </main>
   );

@@ -231,3 +231,28 @@ body{
   border-top: 1px solid rgba(15,23,42,0.08);
   margin: 28px 0;
 }
+
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 15px;
+}
+
+.content th {
+  background: #eef2ff;
+  color: #0f172a;
+  text-align: left;
+  padding: 12px;
+  border: 1px solid rgba(15,23,42,0.15);
+}
+
+.content td {
+  padding: 12px;
+  border: 1px solid rgba(15,23,42,0.12);
+  vertical-align: top;
+}
+
+.content tr:nth-child(even) {
+  background: #f8fbff;
+}

@@ -17,12 +17,4 @@ Tasks:
 - compute month-over-month growth
 - find top-N per category
 
-## Lab C – Warehouse sizing + basic cost visibility
-1. Run a query on a SMALL warehouse
-2. Resize to MEDIUM and compare:
-   - runtime
-   - credits consumed (conceptually)
-3. Enable auto-suspend and test idle cost behavior
-
-Deliverable: a short “what changed and why” summary.
 
