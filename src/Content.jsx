@@ -26,7 +26,18 @@ export default function Content({ week, file }) {
   return (
     <main className="content">
       <div className="contentInner">
-        <ReactMarkdown remarkPlugins={[remarkGfm]}>
+        <ReactMarkdown
+          remarkPlugins={[remarkGfm]}
+          components={{
+            img: ({ node, ...props }) => {
+              let src = props.src;
+              if (src && src.startsWith("/")) {
+                src = `${import.meta.env.BASE_URL}${src.substring(1)}`;
+              }
+              return <img {...props} src={src} />;
+            }
+          }}
+        >
           {content}
         </ReactMarkdown>
       </div>
