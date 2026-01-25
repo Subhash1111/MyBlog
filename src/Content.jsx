@@ -7,7 +7,7 @@ export default function Content({ week, file }) {
   const [content, setContent] = useState("");
 
   useEffect(() => {
-    fetch(`/content/${week}/${file}`)
+    fetch(`${import.meta.env.BASE_URL}content/${week}/${file}`)
       .then((r) => {
         if (!r.ok) throw new Error(`Failed to load content: ${week}/${file}`);
         return r.text();
