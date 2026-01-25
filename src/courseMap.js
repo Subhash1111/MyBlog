@@ -54,5 +54,13 @@ export const courseMap = {
     { file: "05_snowflake_security_features.md", label: "Snowflake Security & Sharing" },
     { file: "06_hands_on.md", label: "Hands-on Practicals" }
   ]
-}
+  },
+  bonus: {
+    label: "Bonus Session – dbt & Cortex AI",
+    sections: [
+      { file: "01_intro_to_dbt.md", label: "Intro to dbt (Data Build Tool)" },
+      { file: "02_intro_to_cortex_ai.md", label: "Intro to Cortex AI" },
+      { file: "03_hands_on.md", label: "Hands-on Practicals" }
+    ]
+  }
 };
