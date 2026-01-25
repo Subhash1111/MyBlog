@@ -27,6 +27,7 @@ By the end of this course, learners will be able to:
 | Week 3 | Ingestion & Orchestration | Snowpipe, Streams, Tasks | Automated pipelines |
 | Week 4 | Transformations & Optimization | SQL vs Snowpark, performance tuning | High performance |
 | Week 5 | Governance & Cost Control | RBAC, masking, monitoring | Enterprise readiness |
+| Bonus Session | dbt & Cortex AI | Advanced Snowflake Features | Future Focus |
 
 
 ---
